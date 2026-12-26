@@ -43,5 +43,5 @@ This project is an Exploratory Data Analysis (EDA) internship task that analyzes
 ## Conclusion
 This project demonstrates how Exploratory Data Analysis can be used to understand student performance and identify patterns using Python.
 
-## 📚 Internship Task
+## Internship Task
 Completed as part of an internship task on Exploratory Data Analysis.
