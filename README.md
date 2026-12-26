@@ -17,8 +17,8 @@ This project is an Exploratory Data Analysis (EDA) internship task that analyzes
 - Seaborn
 
 ## Project Files
-- Student_Performance_EDA(1).ipynb – Jupyter Notebook
-- student_performance(1).csv – Dataset
+- Student_Performance_EDA.ipynb – Jupyter Notebook
+- student_performance.csv – Dataset
 
 ## Analysis Performed
 - Dataset creation
